@@ -19,8 +19,8 @@
 *****************************************************************************************
 '''
 
-# Team ID:          < eYRC#6601 >
-# Author List:      < Shivam, Janhavi, Nikunj, Arun >
+# Team ID:          < 6601 >
+# Author List:      < Shivam Kaware, Janhavi Ladda, Nikunj Jakhotiya, Arun Sharma >
 # Filename:         NV_Task1A.py
 # Functions:        ackermann_wheel_angles
 # Global variables: < List any global variables you add, "None" if you add none >
