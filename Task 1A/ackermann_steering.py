@@ -19,7 +19,7 @@
 *****************************************************************************************
 '''
 
-# Team ID:          < 6601 >
+# Team ID:          <  >
 # Author List:      < Shivam Kaware, Janhavi Ladda, Nikunj Jakhotiya, Arun Sharma >
 # Filename:         NV_Task1A.py
 # Functions:        ackermann_wheel_angles
