@@ -19,8 +19,8 @@
 *****************************************************************************************
 '''
 
-# Team ID:          < eYRC#6601 >
-# Author List:      < Shivam, Janhavi, Nikunj, Arun >
+# Team ID:          <  >
+# Author List:      < Shivam Kaware, Janhavi Ladda, Nikunj Jakhotiya, Arun Sharma >
 # Filename:         lane_detection.py
 # Functions:        detect_lane
 # Global variables: < List any global variables you add, "None" if you add none >
